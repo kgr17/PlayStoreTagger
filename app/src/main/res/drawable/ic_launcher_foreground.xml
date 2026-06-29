@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Phone outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M38,18 L70,18
+            Q76,18 76,24
+            L76,84
+            Q76,90 70,90
+            L38,90
+            Q32,90 32,84
+            L32,24
+            Q32,18 38,18 Z
+            M36,28 L36,80 L72,80 L72,28 Z
+            M54,83 Q54,86 54,86 Q54,86 54,86 Q54,86 54,83 Z
+        "
+        android:strokeWidth="0" />
+
+    <!-- Phone screen bezel inset -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M36,28 L72,28 L72,80 L36,80 Z" />
+
+    <!-- Home indicator dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,83 Q54,86 57,83 Q54,80 51,83 Z" />
+
+    <!-- Play triangle centered on screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,43 L47,65 L65,54 Z" />
+
+</vector>
